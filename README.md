@@ -1,6 +1,6 @@
 # Coffee Consumption & Market Analysis
 
-This project analyzes coffee-related data to identify consumption patterns, trends, and key insights using Python-based data analysis techniques.
+This project analyzes coffee-related data to identify consumption patterns, trends, and key insights using Python-based data analysis technique
 
 ## Objective
 The goal of this analysis is to explore coffee consumption statistics and derive meaningful insights that can support:
